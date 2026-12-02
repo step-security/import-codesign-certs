@@ -1,0 +1,82 @@
+
+# minimatch — dev-only dep via eslint / typescript-eslint; not bundled into dist/index.js
+[[IgnoredVulns]]
+id = "GHSA-c859-jr93-m5j4"
+reason = "minimatch is a transitive dev dependency (eslint, @typescript-eslint); not bundled into dist/index.js and does not affect action runtime"
+
+[[IgnoredVulns]]
+id = "GHSA-g3hv-75wg-m249"
+reason = "minimatch is a transitive dev dependency (eslint, @typescript-eslint); not bundled into dist/index.js and does not affect action runtime"
+
+# tar — dev-only dep via node-gyp; not bundled into dist/index.js
+[[IgnoredVulns]]
+id = "GHSA-25mm-r35j-6hgm"
+reason = "tar is a transitive dev dependency via node-gyp; not bundled into dist/index.js and does not affect action runtime"
+
+[[IgnoredVulns]]
+id = "GHSA-3wwj-8j6r-q339"
+reason = "tar is a transitive dev dependency via node-gyp; not bundled into dist/index.js and does not affect action runtime"
+
+[[IgnoredVulns]]
+id = "GHSA-4pf9-5fpx-xmr6"
+reason = "tar is a transitive dev dependency via node-gyp; not bundled into dist/index.js and does not affect action runtime"
+
+[[IgnoredVulns]]
+id = "GHSA-6wwr-g865-f46r"
+reason = "tar is a transitive dev dependency via node-gyp; not bundled into dist/index.js and does not affect action runtime"
+
+[[IgnoredVulns]]
+id = "GHSA-72fp-85cc-g945"
+reason = "tar is a transitive dev dependency via node-gyp; not bundled into dist/index.js and does not affect action runtime"
+
+[[IgnoredVulns]]
+id = "GHSA-7c32-79xj-j3jp"
+reason = "tar is a transitive dev dependency via node-gyp; not bundled into dist/index.js and does not affect action runtime"
+
+[[IgnoredVulns]]
+id = "GHSA-98v3-7xjr-fg83"
+reason = "tar is a transitive dev dependency via node-gyp; not bundled into dist/index.js and does not affect action runtime"
+
+[[IgnoredVulns]]
+id = "GHSA-ffhw-4r4q-5cwv"
+reason = "tar is a transitive dev dependency via node-gyp; not bundled into dist/index.js and does not affect action runtime"
+
+[[IgnoredVulns]]
+id = "GHSA-gvrf-jx37-rjv5"
+reason = "tar is a transitive dev dependency via node-gyp; not bundled into dist/index.js and does not affect action runtime"
+
+[[IgnoredVulns]]
+id = "GHSA-hqgx-p3r3-2cfg"
+reason = "tar is a transitive dev dependency via node-gyp; not bundled into dist/index.js and does not affect action runtime"
+
+[[IgnoredVulns]]
+id = "GHSA-jmj2-9c5q-vw73"
+reason = "tar is a transitive dev dependency via node-gyp; not bundled into dist/index.js and does not affect action runtime"
+
+[[IgnoredVulns]]
+id = "GHSA-mhqm-9wj8-w7r4"
+reason = "tar is a transitive dev dependency via node-gyp; not bundled into dist/index.js and does not affect action runtime"
+
+[[IgnoredVulns]]
+id = "GHSA-mpg7-vg3p-wc3m"
+reason = "tar is a transitive dev dependency via node-gyp; not bundled into dist/index.js and does not affect action runtime"
+
+[[IgnoredVulns]]
+id = "GHSA-p96f-8xj2-g85p"
+reason = "tar is a transitive dev dependency via node-gyp; not bundled into dist/index.js and does not affect action runtime"
+
+[[IgnoredVulns]]
+id = "GHSA-ph3c-p786-j4rp"
+reason = "tar is a transitive dev dependency via node-gyp; not bundled into dist/index.js and does not affect action runtime"
+
+[[IgnoredVulns]]
+id = "GHSA-qv2w-fc3h-pm27"
+reason = "tar is a transitive dev dependency via node-gyp; not bundled into dist/index.js and does not affect action runtime"
+
+[[IgnoredVulns]]
+id = "GHSA-rgjp-p5j7-w36x"
+reason = "tar is a transitive dev dependency via node-gyp; not bundled into dist/index.js and does not affect action runtime"
+
+[[IgnoredVulns]]
+id = "GHSA-wpwg-r92p-fjjh"
+reason = "tar is a transitive dev dependency via node-gyp; not bundled into dist/index.js and does not affect action runtime"
